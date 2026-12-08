@@ -1,0 +1,43 @@
+$ curl -X GET "http://localhost:3030/fetchDealers"
+[
+  {
+    "_id": "6b1851065287edf4172ee7cf",
+    "id": 1,
+    "city": "El Paso",
+    "state": "Texas",
+    "address": "3 Nova Court",
+    "zip": "88563",
+    "lat": "31.6948",
+    "long": "-106.3",
+    "short_name": "Holdlamis",
+    "full_name": "Holdlamis Car Dealership",
+    "__v": 0
+  },
+  {
+    "_id": "6b1851065287edf4172ee7d0",
+    "id": 2,
+    "city": "Minneapolis",
+    "state": "Minnesota",
+    "address": "6337 Butternut Crossing",
+    "zip": "55402",
+    "lat": "44.9762",
+    "long": "-93.2759",
+    "short_name": "Temp",
+    "full_name": "Temp Car Dealership",
+    "__v": 0
+  },
+  {
+    "_id": "6b1851065287edf4172ee7d1",
+    "id": 3,
+    "city": "Birmingham",
+    "state": "Alabama",
+    "address": "9477 Twin Pines Center",
+    "zip": "35285",
+    "lat": "33.5446",
+    "long": "-86.9292",
+    "short_name": "Sub-Ex",
+    "full_name": "Sub-Ex Car Dealership",
+    "__v": 0
+  }
+]
+... (output truncated, total dealers: 50)
